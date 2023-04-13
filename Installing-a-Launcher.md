@@ -29,3 +29,17 @@ Log into your Microsoft account in the top right.
 ![image](https://user-images.githubusercontent.com/102361830/231904957-6c95807b-f828-4729-ad6d-8f58a4140323.png)
 
 You're done!
+
+## Installing ATLauncher
+
+Go to the [ATLauncher Website](https://atlauncher.com/downloads) and click "Setup" under the Windows category.
+![image](https://user-images.githubusercontent.com/102361830/231905242-b103f453-b0b1-466c-80f5-1a041e9ad66b.png)
+
+Run the executable file you just downloaded, then make your way through the installer. Once the installer is done, run ATLauncher.
+
+Once you're in ATLauncher, go to the Accounts tab.
+![image](https://user-images.githubusercontent.com/102361830/231905504-c8ef0027-079a-47ed-8b39-e1e240e6d79a.png)
+
+Click the "Login with Microsoft" button and follow the instructions it gives you.
+
+You're done!
