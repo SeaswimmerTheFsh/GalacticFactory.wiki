@@ -18,4 +18,14 @@ You can decide which of the following launchers you want to use based on persona
 Go to the [Prism Launcher Website](https://prismlauncher.org/download/) and press the "Installer (.exe)" button.
 ![image](https://user-images.githubusercontent.com/102361830/231900977-9795cf7f-bfec-423b-860e-6836c7d8927a.png)
 
-a
+Run the executable file you just downloaded, then make your way through the installer. Once the installer is done, run Prism Launcher.
+
+Log into your Microsoft account in the top right.
+
+![image](https://user-images.githubusercontent.com/102361830/231904824-850a0475-5d67-4ed8-86f5-fc65c5f1e1db.png)
+
+![image](https://user-images.githubusercontent.com/102361830/231904868-c68ad3f9-ea83-4816-a854-ee2398db4e13.png)
+
+![image](https://user-images.githubusercontent.com/102361830/231904957-6c95807b-f828-4729-ad6d-8f58a4140323.png)
+
+You're done!
