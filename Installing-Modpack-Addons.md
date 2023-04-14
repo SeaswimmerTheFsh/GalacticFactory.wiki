@@ -1,6 +1,6 @@
 _If you want access to voice chat or better third person/first person animations, read this!_
 
-Download whichever addon packs you want [here](https://github.com/SeaswimmerTheFsh/GalacticFactory/releases/tag/Optional). For the purposes of this guide, I'll be downloading both Voice Chat and Client-Side Mods.
+Download whichever addon packs you want [here](https://github.com/SeaswimmerTheFsh/GalacticFactory/releases). For the purposes of this guide, I'll be downloading both Voice Chat and Client-Side Mods.
 
 ![image](https://user-images.githubusercontent.com/102361830/231911875-9cc8c235-f22b-4155-bb04-46ae669b3885.png)
 
