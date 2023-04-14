@@ -2,4 +2,4 @@ Welcome to the GalacticFactory wiki! Currently, this only contains an installati
 
 # [Installing a Launcher](https://github.com/SeaswimmerTheFsh/GalacticFactory/wiki/Installing-a-Launcher)
 # [Installing the Modpack](https://github.com/SeaswimmerTheFsh/GalacticFactory/wiki/Installing-the-Modpack)
-# [Installing the Modpack's Addons](https://github.com/SeaswimmerTheFsh/GalacticFactory/wiki/Installing-the-Modpack's-Addons)
+# [Installing Modpack Addons](https://github.com/SeaswimmerTheFsh/GalacticFactory/wiki/Installing-Modpack-Addons)
