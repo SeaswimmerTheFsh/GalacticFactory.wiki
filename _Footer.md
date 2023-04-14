@@ -1,1 +1,1 @@
-[GalacticFactory Discord](https://invite.galacticfactory.cc)
+Need help? Open a support ticket in the [GalacticFactory Discord](https://invite.galacticfactory.cc)!
