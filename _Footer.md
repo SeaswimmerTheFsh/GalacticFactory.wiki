@@ -1,1 +1,1 @@
-[Next Page](https://github.com/SeaswimmerTheFsh/GalacticFactory/wiki/Installing-the-Modpack)
+[GalacticFactory Discord](https://invite.galacticfactory.cc)
