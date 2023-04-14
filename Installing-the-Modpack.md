@@ -1,4 +1,3 @@
-# Installing the Modpack
 __There is no installation guide for the vanilla launcher. I will not provide support to those using the vanilla launcher.__
 ## Prism Launcher
 _Note: This guide was written with Prism Launcher in mind, but due to Prism Launcher's nature as a fork of MultiMC, the steps should be very similar._
