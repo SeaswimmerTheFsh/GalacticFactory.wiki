@@ -1,1 +1,1 @@
-[Next Page](https://github.com/SeaswimmerTheFsh/GalacticFactory/wiki/Installing_the_Modpack
+[Next Page](https://github.com/SeaswimmerTheFsh/GalacticFactory/wiki/Installing_the_Modpack)
