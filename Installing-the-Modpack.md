@@ -1,5 +1,5 @@
-__There is no installation guide for the vanilla launcher. I will not provide support to those using the vanilla launcher.__
-## Prism Launcher
+__There is no installation guide for the vanilla launcher. GalacticFactory will not provide support to those using the vanilla launcher.__
+# Prism Launcher
 _Note: This guide was written with Prism Launcher in mind, but due to Prism Launcher's nature as a fork of MultiMC, the steps should be very similar._
 
 Click the "Add Instance" button in the top left of Prism Launcher
@@ -18,7 +18,7 @@ After a few seconds, a window should pop up containing download links for "Block
 
 ![image](https://user-images.githubusercontent.com/102361830/231910019-49bea1de-ebb4-4a26-aaf8-f64a30f17e69.png)
 
-## ATLauncher
+# ATLauncher
 Click the "Packs" tab on the right side of the ATLauncher window, then click the "CurseForge" tab on the left, type in "All of Fabric 6" in the search bar, then press enter and scroll down until you find the pack. When you find the pack, press "New Instance" to install it.
 
 ![image](https://user-images.githubusercontent.com/102361830/231913481-ddecda5e-35b7-455c-af2a-caefaee23a3b.png)
@@ -28,7 +28,7 @@ Once you're prompted to download some mods from CurseForge's website, after you 
 
 ![image](https://user-images.githubusercontent.com/102361830/231913943-a819855b-de8f-4fa1-b418-7469154d50d3.png)
 
-## CurseForge
+# CurseForge
 Type in "All of Fabric 6" in the search bar, then scroll down until you find the modpack.
 
 ![image](https://user-images.githubusercontent.com/102361830/231914552-65dfec2e-18d9-4b88-9fa6-82d6dc16a665.png)
