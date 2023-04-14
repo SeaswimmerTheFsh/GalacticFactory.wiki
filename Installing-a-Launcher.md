@@ -1,4 +1,3 @@
-# Installing a Launcher
 As you may or may not know, [GalacticFactory](https://invite.galacticfactory.cc) does not provide support for individuals using the vanilla launcher.
 
 Instead, we recommend people use a third party launcher, such as Prism Launcher, ATLauncher, or CurseForge.
