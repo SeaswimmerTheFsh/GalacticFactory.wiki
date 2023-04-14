@@ -7,7 +7,7 @@ Download whichever addon packs you want [here](https://github.com/SeaswimmerTheF
 Extract both files to their own folders.
 ![image](https://i.imgur.com/7DB9Pbh.gif)
 
-## Prism Launcher
+# Prism Launcher
 Go into Prism Launcher and right-click your "All of Fabric 6" instance, then click "Edit".
 
 ![image](https://user-images.githubusercontent.com/102361830/231912008-48f8221a-c726-4cb4-be6a-afab383a7c39.png)
@@ -22,7 +22,7 @@ Select all of the .jar files in the folders you extracted to earlier, then click
 
 You're done!
 
-## ATLauncher
+# ATLauncher
 Go into the Instances tab and click on the "Open Folder" button on your "All of Fabric 6" instance.
 
 ![image](https://user-images.githubusercontent.com/102361830/231915733-8f95e670-56b7-4c1b-81a1-9b5c6f379ebc.png)
@@ -33,7 +33,7 @@ Navigate into your mods folder, then copy and paste the files you extracted earl
 
 You're done!
 
-## CurseForge
+# CurseForge
 
 Click on your "All of Fabric 6" instance.
 
