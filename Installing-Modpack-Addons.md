@@ -1,4 +1,4 @@
-# Adding Modpack Addons
+# Installing Modpack Addons
 _If you want access to voice chat or better third person/first person animations, read this!_
 
 Download whichever addon packs you want [here](https://github.com/SeaswimmerTheFsh/GalacticFactory/releases/tag/Optional). For the purposes of this guide, I'll be downloading both Voice Chat and Client-Side Mods.
