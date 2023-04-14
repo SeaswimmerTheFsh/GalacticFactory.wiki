@@ -4,7 +4,7 @@ Instead, we recommend people use a third party launcher, such as Prism Launcher,
 
 This page will guide you through the process of installing these launchers.
 
-### Installing Java
+## Installing Java
 Go to [this link](https://java.galacticfactory.cc) and run the installer it downloads.
 
 If you are not on Windows you can find a compatible version [here](https://adoptium.net/temurin/releases/), just make sure you're using JDK 17.
