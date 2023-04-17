@@ -32,19 +32,3 @@ Navigate into your mods folder, then copy and paste the files you extracted earl
 ![image](https://i.imgur.com/AdRKeIf.gif)
 
 You're done!
-
-# CurseForge
-
-Click on your "All of Fabric 6" instance.
-
-![image](https://user-images.githubusercontent.com/102361830/231915964-dec85451-4623-44e5-bf48-e660b90e597a.png)
-
-Open up the options dropdown next to the play button and click on "Open Folder".
-
-![image](https://user-images.githubusercontent.com/102361830/231916052-2e0ee28f-af91-4bc6-a921-65bc086d90d9.png)
-
-Navigate into your mods folder, then copy and paste the files you extracted earlier into your mods folder.
-
-![image](https://i.imgur.com/AdRKeIf.gif)
-
-You're done!
