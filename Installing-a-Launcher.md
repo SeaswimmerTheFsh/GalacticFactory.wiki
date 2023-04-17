@@ -1,6 +1,6 @@
 As you may or may not know, [GalacticFactory](https://invite.galacticfactory.cc) does not provide support for individuals using the vanilla launcher.
 
-Instead, we recommend people use a third party launcher, such as Prism Launcher, ATLauncher, or CurseForge.
+Instead, we recommend people use a third party launcher, such as Prism Launcher or ATLauncher.
 
 This page will guide you through the process of installing these launchers.
 
@@ -42,14 +42,3 @@ Once you're in ATLauncher, go to the Accounts tab.
 Click the "Login with Microsoft" button and follow the instructions it gives you.
 
 You're done!
-
-## Installing CurseForge
-
-Go to the [CurseForge Launcher Website](https://download.curseforge.com/) and click the "Download" button.
-![image](https://user-images.githubusercontent.com/102361830/231908831-8644e3df-20e5-4814-ab8f-dce839359b4e.png)
-
-Run the executable file you just downloaded, then make your way through the installer. Once the installer is done, run CurseForge.
-
-Select Minecraft in the "Choose a Game" menu.
-
-CurseForge uses the vanilla launcher to physically launch the game, it just automates the typically annoying process of creating and managing separate folders and instances, so you're done!
