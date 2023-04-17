@@ -26,10 +26,3 @@ Click the "Packs" tab on the right side of the ATLauncher window, then click the
 Once you're prompted to download some mods from CurseForge's website, after you download them they should be automatically detected by ATLauncher, assuming you haven't changed your browser's downloads folder. You can click the "Open All In Browser" button to open all of the remaining links in your browser. After this, you should be good to go!
 
 ![image](https://user-images.githubusercontent.com/102361830/231913943-a819855b-de8f-4fa1-b418-7469154d50d3.png)
-
-# CurseForge
-Type in "All of Fabric 6" in the search bar, then scroll down until you find the modpack.
-
-![image](https://user-images.githubusercontent.com/102361830/231914552-65dfec2e-18d9-4b88-9fa6-82d6dc16a665.png)
-
-You're done!
